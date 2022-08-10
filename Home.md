@@ -38,8 +38,11 @@ Para empezar, se agregaron los nodos seleccionados al espacio de trabajo y se re
 
 En primer lugar se realizó la configuración del router inalámbrico creando la red doméstica. Se le proporcionó un nombre, se habilitó el protocolo DHCP y se asigno una dirección IP estática al servidor DNS.
 
-En segundo lugar se configuró el portátil extrayendo el módulo Ethernet en el costado e instalando el módulo inalámbirco WPC300N en su lugar. Seguido de esto, en la pestaña de escritorio se accedió a la configuración de PC inalámrbrica en la que se conectó el portátil a la red doméstica creada anteriormente.
+En segundo lugar, pestaña de vista física  se configuró el portátil extrayendo el módulo Ethernet en el costado en la pestaña de vista física e instalando el módulo inalámbirco WPC300N en su lugar. Seguido de esto, en la pestaña de escritorio se accedió a la configuración de PC inalámrbrica en la que se conectó el portátil a la red doméstica creada anteriormente.
 
+Para la configuración de la PC se seleccionó en el escritorio la pestaña de configuración IP. Estando en esa pestaña, se habilitó el protocolo DHCP para que recibiera una dirección IP asignada por el router. Para verificar el exito de este procedimiento, se ejecutó el comando ipconfig en la pestaña "Command Prompt" asegurando que la IP estuviera asignada al dispositivo.
+
+Siguiendo con la nube de Internet, en la pestaña de vista física se instalaron los módulos de conexión de módem de cable (PT-CLOUD-NM-1CX) y de conexión Ethernet de cable de cobre (CLOUD-NM-1CFE). En la pestaña de configuración se seleccióno la pestaña "CONNECTIONS" y se eligió como puerto inicial (From) "Coaxial7" y puerto final (To) "Ethernet6", los que se seleccionaron en el cableado. Por último en la opción "INTERFACE" en la configuración de Ethernet6 se eligió "Cable" como proveedor.
 
 
 
