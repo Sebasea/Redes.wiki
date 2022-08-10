@@ -44,12 +44,12 @@ Para la configuración de la PC se seleccionó en el escritorio la pestaña de c
 
 Siguiendo con la nube de Internet, en la pestaña de vista física se instalaron los módulos de conexión de módem de cable (PT-CLOUD-NM-1CX) y de conexión Ethernet de cable de cobre (CLOUD-NM-1CFE). En la pestaña de configuración se seleccióno la pestaña "CONNECTIONS" y se eligió como puerto inicial (From) "Coaxial7" y puerto final (To) "Ethernet6", los que se seleccionaron en el cableado. Por último en la opción "INTERFACE" en la configuración de Ethernet6 se eligió "Cable" como proveedor.
 
-
-
-
+Por último, se configuró el servidor de cisco.com. En la pestaña de servicios se seleccionó la opción "DHCP" y se activó este servicio, el nombre de grupo, gateway predeterminado, servidor DNS, dirección IP, máscara de subred y la cantidad máxima de usuarios. Despues se configuró como servidor DNS activando este servicio en la pestaña correspondiente, asignandole el nombre, la dirección y la asignación de gateway, DNS y IPv4 de manera estática, procedimiento que se repitio para la interfaz "FastEthernet con la dirección IP y la máscara de subred. 
 
 
 ## Conclusiones
+
+
 
 ## Desafíos
 
