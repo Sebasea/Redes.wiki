@@ -2,6 +2,8 @@
 
 ## Archivo Packet Tracer
 
+[Solución](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvicl_unisabana_edu_co/EQ-NDGH03wdKqWVfsQ6A7wMBdlyH-LUUO-qKQ9MyCib0Bw?e=uy7k4x)
+
 ## Elementos de red
 Para la elaboración de este laboratorio se seleccionaron los siguientes elementos:
  - Servidor-PT
@@ -16,8 +18,8 @@ Para la elaboración de este laboratorio se seleccionaron los siguientes element
 
 ## Tipo de red
 El tipo de red utilizada en el desarrollo de este ejercicio es una red doméstica, que califica como red WLAN (Wireless Local Area Network) que permite el alcance de una red LAN (Local Area Network) pero utilizando el aire como medio de transmisión para la conexión de dispositivos a distancia. 
-## Topología 
-Se desarrolló una topología simple en árbol ya que el servidor se conecta a la nube, seguido por el módem que actúa como nodo central del cual se ramifican los nodos terminales (PC, portátil y smartphone).  
+## Topología [2]
+Se desarrolló una topología simple en árbol ya que el servidor se conecta a la nube, seguido por el módem que actúa como nodo central del cual se ramifican los nodos terminales (PC, portátil y smartphone). [3] 
 
 ## Especificaciones
 ### Arquitecturas
@@ -38,15 +40,15 @@ Para empezar, se agregaron los nodos seleccionados al espacio de trabajo y se re
 
 ### Configuración de los dispositivos
 
-En primer lugar se realizó la configuración del router inalámbrico creando la red doméstica. Se le proporcionó un nombre, se habilitó el protocolo DHCP y se asigno una dirección IP estática al servidor DNS.
+En primer lugar se realizó la configuración del router inalámbrico creando la red doméstica. Se le proporcionó un nombre, se habilitó el protocolo DHCP y se asigno una dirección IP estática al servidor DNS.[1]
 
-En segundo lugar, pestaña de vista física  se configuró el portátil extrayendo el módulo Ethernet en el costado en la pestaña de vista física e instalando el módulo inalámbirco WPC300N en su lugar. Seguido de esto, en la pestaña de escritorio se accedió a la configuración de PC inalámrbrica en la que se conectó el portátil a la red doméstica creada anteriormente.
+En segundo lugar, pestaña de vista física  se configuró el portátil extrayendo el módulo Ethernet en el costado en la pestaña de vista física e instalando el módulo inalámbirco WPC300N en su lugar. Seguido de esto, en la pestaña de escritorio se accedió a la configuración de PC inalámrbrica en la que se conectó el portátil a la red doméstica creada anteriormente.[1]
 
-Para la configuración de la PC se seleccionó en el escritorio la pestaña de configuración IP. Estando en esa pestaña, se habilitó el protocolo DHCP para que recibiera una dirección IP asignada por el router. Para verificar el exito de este procedimiento, se ejecutó el comando ipconfig en la pestaña "Command Prompt" asegurando que la IP estuviera asignada al dispositivo.
+Para la configuración de la PC se seleccionó en el escritorio la pestaña de configuración IP. Estando en esa pestaña, se habilitó el protocolo DHCP para que recibiera una dirección IP asignada por el router. Para verificar el exito de este procedimiento, se ejecutó el comando ipconfig en la pestaña "Command Prompt" asegurando que la IP estuviera asignada al dispositivo.[1]
 
-Siguiendo con la nube de Internet, en la pestaña de vista física se instalaron los módulos de conexión de módem de cable (PT-CLOUD-NM-1CX) y de conexión Ethernet de cable de cobre (CLOUD-NM-1CFE). En la pestaña de configuración se seleccióno la pestaña "CONNECTIONS" y se eligió como puerto inicial (From) "Coaxial7" y puerto final (To) "Ethernet6", los que se seleccionaron en el cableado. Por último en la opción "INTERFACE" en la configuración de Ethernet6 se eligió "Cable" como proveedor.
+Siguiendo con la nube de Internet, en la pestaña de vista física se instalaron los módulos de conexión de módem de cable (PT-CLOUD-NM-1CX) y de conexión Ethernet de cable de cobre (CLOUD-NM-1CFE). En la pestaña de configuración se seleccióno la pestaña "CONNECTIONS" y se eligió como puerto inicial (From) "Coaxial7" y puerto final (To) "Ethernet6", los que se seleccionaron en el cableado. Por último en la opción "INTERFACE" en la configuración de Ethernet6 se eligió "Cable" como proveedor.[1]
 
-Por último, se configuró el servidor de cisco.com. En la pestaña de servicios se seleccionó la opción "DHCP" y se activó este servicio, el nombre de grupo, gateway predeterminado, servidor DNS, dirección IP, máscara de subred y la cantidad máxima de usuarios. Despues se configuró como servidor DNS activando este servicio en la pestaña correspondiente, asignandole el nombre, la dirección y la asignación de gateway, DNS y IPv4 de manera estática, procedimiento que se repitio para la interfaz "FastEthernet con la dirección IP y la máscara de subred. 
+Por último, se configuró el servidor de cisco.com. En la pestaña de servicios se seleccionó la opción "DHCP" y se activó este servicio, el nombre de grupo, gateway predeterminado, servidor DNS, dirección IP, máscara de subred y la cantidad máxima de usuarios. Despues se configuró como servidor DNS activando este servicio en la pestaña correspondiente, asignandole el nombre, la dirección y la asignación de gateway, DNS y IPv4 de manera estática, procedimiento que se repitio para la interfaz "FastEthernet con la dirección IP y la máscara de subred. [1]
 
 
 ## Conclusiones
@@ -79,6 +81,6 @@ Y se comprobó el acceso desde los demás dispositivos:
 Se tuvieron dificultades con la versión de Cisco Packet Tracer ya que está no permitia acceder a la configuración completa del servidor. Por otro lado, el archivo tuvo problemas para ser exportado y no se pudo trabajar en algunos dispositivos.
 
 # REFERENCIAS
-- Abul, A. K. (s. f.). Packet Tracer - Creaciónn de una red simple. StuDocu. https://www.studocu.com/pe/document/universidad-tecnologica-del-peru/arquitectura-de-computadoras/1125-packet-tracer-creacion-de-una-red-simple/16798412de Luz, S. (2022, 18 mayo).
-- de Luz, S. (2022, 18 mayo). Qué es la LAN y la WLAN en un router inalámbrico. RedesZone. https://www.redeszone.net/tutoriales/redes-cable/lan-wlan-que-es-caracteristicas/
-- EcuRed. (s. f.). Red en árbol - EcuRed. . https://www.ecured.cu/Red_en_%C3%A1rbol
+[1] Abul, A. K. (s. f.). Packet Tracer - Creaciónn de una red simple. StuDocu. https://www.studocu.com/pe/document/universidad-tecnologica-del-peru/arquitectura-de-computadoras/1125-packet-tracer-creacion-de-una-red-simple/16798412de Luz, S. (2022, 18 mayo).
+[2] de Luz, S. (2022, 18 mayo). Qué es la LAN y la WLAN en un router inalámbrico. RedesZone. https://www.redeszone.net/tutoriales/redes-cable/lan-wlan-que-es-caracteristicas/
+[2] EcuRed. (s. f.). Red en árbol - EcuRed. . https://www.ecured.cu/Red_en_%C3%A1rbol
