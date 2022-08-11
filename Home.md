@@ -17,8 +17,8 @@ Para la elaboración de este laboratorio se seleccionaron los siguientes element
  - Cable directo de cobre
 
 ## Tipo de red
-El tipo de red utilizada en el desarrollo de este ejercicio es una red doméstica, que califica como red WLAN (Wireless Local Area Network) que permite el alcance de una red LAN (Local Area Network) pero utilizando el aire como medio de transmisión para la conexión de dispositivos a distancia. 
-## Topología [2]
+El tipo de red utilizada en el desarrollo de este ejercicio es una red doméstica, que califica como red WLAN (Wireless Local Area Network) que permite el alcance de una red LAN (Local Area Network) pero utilizando el aire como medio de transmisión para la conexión de dispositivos a distancia. [2]
+## Topología 
 Se desarrolló una topología simple en árbol ya que el servidor se conecta a la nube, seguido por el módem que actúa como nodo central del cual se ramifican los nodos terminales (PC, portátil y smartphone). [3] 
 
 ## Especificaciones
