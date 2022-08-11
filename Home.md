@@ -1,5 +1,7 @@
 # CREACIÓN DE RED DOMÉSTICA EN CISCO PACKET TRACER
 
+## Archivo Packet Tracer
+
 ## Elementos de red
 Para la elaboración de este laboratorio se seleccionaron los siguientes elementos:
  - Servidor-PT
