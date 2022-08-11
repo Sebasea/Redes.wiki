@@ -49,9 +49,32 @@ Por último, se configuró el servidor de cisco.com. En la pestaña de servicios
 
 ## Conclusiones
 
+Para finalizar se ejecutó el comando ping para verificar la conectividad del servidor Cisco.com
+
+
+![WhatsApp Image 2022-08-10 at 9 54 20 PM](https://user-images.githubusercontent.com/78554835/184132186-2903d314-d765-4e42-bae8-8678bb305f1e.jpeg)
+
+
+Y se comprobó el acceso desde los demás dispositivos:
+
+**PC**
+
+![WhatsApp Image 2022-08-10 at 9 54 20 PM (1)](https://user-images.githubusercontent.com/78554835/184132282-b3145e5d-9803-465b-a847-935beb5e5ddd.jpeg)
+
+
+**PORTÁTIL**
+
+![WhatsApp Image 2022-08-10 at 9 54 20 PM (2)](https://user-images.githubusercontent.com/78554835/184132257-751c1313-cf34-4587-a1c5-fb12f0fb1b33.jpeg)
+
+
+**SMARTPHONE**
+
+![WhatsApp Image 2022-08-10 at 9 54 20 PM (3)](https://user-images.githubusercontent.com/78554835/184132331-20327355-8453-4068-94d2-b7703f49cddf.jpeg)
 
 
 ## Desafíos
+
+Se tuvieron dificultades con la versión de Cisco Packet Tracer ya que está no permitia acceder a la configuración completa del servidor. Por otro lado, el archivo tuvo problemas para ser exportado y no se pudo trabajar en algunos dispositivos.
 
 # REFERENCIAS
 - Abul, A. K. (s. f.). Packet Tracer - Creaciónn de una red simple. StuDocu. https://www.studocu.com/pe/document/universidad-tecnologica-del-peru/arquitectura-de-computadoras/1125-packet-tracer-creacion-de-una-red-simple/16798412de Luz, S. (2022, 18 mayo).
