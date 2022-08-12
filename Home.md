@@ -27,6 +27,7 @@ Se hizo uso de la arquitectura Cliente-Servidor debido a que se relacionaba por 
 ### Servicios
 Se usó el servicio DNS el cual es el sistema traductor del nombre de dominios aptos para la lectura humana a direcciones IP aptas para la lectura de la computadora. [5] 
 ### Modelos
+Usamos el modelo TCP/IP debido a su facilidad de envio y entrega de datos, la IP es la dirección que recibe los datos y el TCP se encarga de la entrega de datis a dicha dirección IP.[7] 
 ### Protocolos
 Se hizo uso del DHCP, el cual otorga la dirección IP y el servicio HTTP que permite el manejo de Paginas web. [4] 
 
@@ -90,3 +91,4 @@ Se tuvieron dificultades con la versión de Cisco Packet Tracer ya que está no 
 [4] OpenWebinars. (s. f.). Protocolo de red: Qué es, tipos y características . https://openwebinars.net/blog/protocolo-de-red-que-es-tipos-y-caracteristicas/.
 [5] AWS. (s. f.). ¿Qué es DNS? . https://aws.amazon.com/es/route53/what-is-dns/.
 [6] Tecnologias Información. (s. f.). La arquitectura de servidores: Cliente-Servidor y Multicapa . https://www.tecnologias-informacion.com/arquitectura-servidores.html.
+[7] Avast. (s. f.). ¿Qué es TCP/IP y cómo funciona? . https://www.avast.com/es-es/c-what-is-tcp-ip#topic-1.
