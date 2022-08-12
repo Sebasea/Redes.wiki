@@ -25,9 +25,10 @@ Se desarrolló una topología simple en árbol ya que el servidor se conecta a l
 ### Arquitecturas
 
 ### Servicios
-Se hizo uso del DHCP, el cual otorga la dirección IP, se usó el DNS el cual ofrece el servicio de nombres de dominio y el servicio HTTP que permite el manejo de Paginas web.
+Se usó el servicio DNS el cual es el sistema traductor del nombre de dominios aptos para la lectura humana a direcciones IP aptas para la lectura de la computadora. [5] 
 ### Modelos
 ### Protocolos
+Se hizo uso del DHCP, el cual otorga la dirección IP y el servicio HTTP que permite el manejo de Paginas web. [4] 
 
 ## Desarrollo 
 
@@ -85,6 +86,6 @@ Se tuvieron dificultades con la versión de Cisco Packet Tracer ya que está no 
 # REFERENCIAS
 [1] Abul, A. K. (s. f.). Packet Tracer - Creaciónn de una red simple. StuDocu. https://www.studocu.com/pe/document/universidad-tecnologica-del-peru/arquitectura-de-computadoras/1125-packet-tracer-creacion-de-una-red-simple/16798412de Luz, S. (2022, 18 mayo).
 [2] de Luz, S. (2022, 18 mayo). Qué es la LAN y la WLAN en un router inalámbrico. RedesZone. https://www.redeszone.net/tutoriales/redes-cable/lan-wlan-que-es-caracteristicas/
-[2] EcuRed. (s. f.). Red en árbol - EcuRed. . https://www.ecured.cu/Red_en_%C3%A1rbol
-[4] Quora. (s. f.). ¿Cuáles son los servicios que ofrecen los servidores? . https://es.quora.com/Cu%C3%A1les-son-los-servicios-que-ofrecen-los-servidores
-
+[3] EcuRed. (s. f.). Red en árbol - EcuRed. . https://www.ecured.cu/Red_en_%C3%A1rbol
+[4] OpenWebinars. (s. f.). Protocolo de red: Qué es, tipos y características . https://openwebinars.net/blog/protocolo-de-red-que-es-tipos-y-caracteristicas/
+[5] AWS. (s. f.). ¿Qué es DNS? . https://aws.amazon.com/es/route53/what-is-dns/
